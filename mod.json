@@ -1,0 +1,33 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"mac": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "collabeditor.collab-editor",
+	"name": "Collab Editor",
+	"developer": "CollabEditor",
+	"description": "Edita el mismo nivel con otras personas en tiempo real.",
+	"repository": "",
+	"tags": ["editor", "online", "utility"],
+	"settings": {
+		"server-url": {
+			"type": "string",
+			"name": "URL del servidor",
+			"description": "Dirección del servidor Collab Editor (por ejemplo http://mi-servidor:8787).",
+			"default": "http://127.0.0.1:8787"
+		},
+		"player-name": {
+			"type": "string",
+			"name": "Nombre",
+			"description": "Nombre que verán los demás jugadores.",
+			"default": ""
+		},
+		"show-cursors": {
+			"type": "bool",
+			"name": "Mostrar cursores",
+			"default": true
+		}
+	}
+}
