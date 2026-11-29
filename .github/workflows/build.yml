@@ -1,0 +1,25 @@
+name: Build Collab Editor
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        config:
+          - { name: Windows, os: windows-latest }
+          - { name: macOS, os: macos-latest }
+    name: ${{ matrix.config.name }}
+    runs-on: ${{ matrix.config.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the mod
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          combine: true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: collab-editor-${{ matrix.config.name }}
+          path: ./build/*.geode
