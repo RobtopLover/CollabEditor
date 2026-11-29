@@ -49,9 +49,4 @@ class $modify(CEEditorPauseLayer, EditorPauseLayer) {
         this->addChild(btn, 10);
         return true;
     }
-
-    void saveLevel() {
-        EditorPauseLayer::saveLevel();
-        Session::get().onLocalSave();
-    }
 };
